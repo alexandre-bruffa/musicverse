@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 1024 1024"><defs>
+<radialGradient id="bg" cx="50%" cy="35%" r="80%"><stop offset="0" stop-color="#3A2A7A"/><stop offset="1" stop-color="#0E0A2A"/></radialGradient>
+<radialGradient id="pl" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#FFE9A0"/><stop offset=".5" stop-color="#FF8A5B"/><stop offset="1" stop-color="#C2366C"/></radialGradient>
+<linearGradient id="st" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FE0FF"/><stop offset="1" stop-color="#8B6CFF"/></linearGradient></defs>
+<rect width="1024" height="1024" fill="url(#bg)"/>
+<rect x="560" y="190" width="56" height="470" rx="28" fill="url(#st)"/>
+<path d="M590 190 C760 250 840 340 780 500 C770 400 700 350 590 330Z" fill="url(#st)"/>
+<ellipse cx="420" cy="690" rx="300" ry="78" fill="none" stroke="#FFD27A" stroke-width="26" transform="rotate(-18 420 690)" opacity=".55"/>
+<circle cx="420" cy="690" r="190" fill="url(#pl)"/>
+<path d="M155 760 A300 78 -18 0 0 690 590" fill="none" stroke="#FFD27A" stroke-width="26"/>
+<path d="M300 610 A150 150 0 0 1 470 545" fill="none" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="18" stroke-linecap="round"/>
+</svg>
